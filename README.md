@@ -27,7 +27,7 @@
 
 - **Frontend**: Vanilla HTML5, Modern CSS3 (Lavender Blush Design System), Modular ES6 JavaScript. Zero npm build friction.
 - **Backend**: Python 3.12+, Django 5.2 LTS, Django REST Framework, SimpleJWT.
-- **Database**: Dual architecture: PostgreSQL (Production/Docker) with SQLite fallback for immediate local execution.
+- **Database**: PostgreSQL (Neon PostgreSQL / Docker PostgreSQL via `DATABASE_URL` or `POSTGRES_*`).
 - **AI & ML Integration**: Groq Llama-3.1-8B-Instant, OpenAI GPT-4o-mini, PyPDF2 resume parsing, and Web Speech/Audio APIs.
 - **DevOps**: Docker, Docker Compose, GitHub Actions CI/CD.
 

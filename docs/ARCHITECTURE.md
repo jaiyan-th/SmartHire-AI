@@ -37,7 +37,7 @@
 +-----------------------------+     |       AI INTEGRATIONS         |
 |      DATA PERSISTENCE       |     |  - OpenAI / Groq LLM API      |
 |  - PostgreSQL (Production)  |     |  - Local Deterministic Fallback|
-|  - SQLite (Local Dev)       |     |  - PyPDF2 Resume Parser       |
+|  - Connection Pooling       |     |  - PyPDF2 Resume Parser       |
 +-----------------------------+     +-------------------------------+
 ```
 
